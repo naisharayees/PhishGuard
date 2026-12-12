@@ -3,3 +3,5 @@ node_modules/
 .tools/
 dist/
 .DS_Store
+Claude outputs/
+_ui-backup/
